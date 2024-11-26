@@ -11,10 +11,10 @@
         <ToolBarTray Height="40" VerticalAlignment="Top" HorizontalAlignment="left" DockPanel.Dock="Top" Background="Bisque">
             <ToolBar x:Name="applicationToolBar" Height="40" Width="180" Background="Ivory">
                 <Button x:Name="newButton" Height="38" Width="38">
-                    <Image Height="32" Source="/new.png" Stretch="Fill" Width="32"/>
+                    <Image Width="32" Height="32" Source="/new.png"/>
                 </Button>
                 <Button x:Name="openButton" Height="38" Width="38">
-                    <Image Height="32" Source="/open.png" Stretch="Fill" Width="32"/>
+                    <Image Width="32" Height="32" Source="/open.png"/>
                 </Button>
                 <Button x:Name="saveButton" Height="38" Width="38">
                     <Image Width="32" Height="32" Source="/save.png"/>
@@ -33,7 +33,7 @@
                 <ToggleButton x:Name="underlineButton" Height="38" Width="38">
                     <Image Width="32" Height="32" Source="/underline.png"/>
                 </ToggleButton>
-                
+
             </ToolBar>
         </ToolBarTray>
     </DockPanel>
