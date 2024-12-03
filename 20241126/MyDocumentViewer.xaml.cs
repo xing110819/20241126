@@ -84,5 +84,10 @@ namespace _20241126
             var property_fontColor = rtbEditor.Selection.GetPropertyValue(TextElement.ForegroundProperty);
             fontColorPicker.SelectedColor = ((SolidColorBrush)property_fontColor).Color;
         }
+
+        private void trashButton_Click(object sender, RoutedEventArgs e)
+        {
+            rtbEditor.Document.Blocks.Clear();
+        }
     }
 }
